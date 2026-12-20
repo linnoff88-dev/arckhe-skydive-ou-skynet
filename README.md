@@ -59,7 +59,7 @@ Hover, FreeFall, OpenSky e três open-skydive (Anil-matcha, Valen-Team, Steelman
 **O Hover é a opção aberta que o ARCKHÉ AI mostra**: os freios estão escritos no código (45 s para aprovar envio,
 compra, apagar ou mudar acesso; Esc duas vezes para; mexer o mouse pausa; janela anônima e campo de senha
 bloqueados; print da tela desligado no padrão) e o cérebro pode ser a sua assinatura do ChatGPT ou do Claude.
-Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do código: https://github.com/linnoff88-dev/hover
+Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do código: https://github.com/linnoff88-dev/arckhe-hover
 
 ## O processo, do início ao fim
 
@@ -76,4 +76,4 @@ Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do c�
 
 Passo a passo para construir do zero: [PLAYBOOK.md](PLAYBOOK.md).
 
-Grátis no [arckhe](https://arckhe). Licença MIT.
+Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet). Licença MIT.
