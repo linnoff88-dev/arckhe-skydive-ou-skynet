@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>¿Skydive o Skynet? Pon a prueba al operador de tu PC antes de darle el control</title>
 <meta name="description" content="La IA ahora ve tu pantalla, hace clic y escribe por ti. El kit gratis incluye un banco de pruebas, el puntaje del operador, 12 preguntas antes de darle el control y una comparación de operadores de código abierto.">
 <meta property="og:title" content="¿Skydive o Skynet? La IA ahora hace clic por ti">
-<meta property="og:description" content="Prueba cualquier operador de PC en un entorno que simula sus acciones antes de darle acceso a tus archivos. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/skydive-ou-skynet/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/skydive-ou-skynet/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/skydive-ou-skynet/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/skydive-ou-skynet/guia/es/">
+<meta property="og:description" content="Prueba cualquier operador de PC en un entorno que simula sus acciones antes de darle acceso a tus archivos. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -313,9 +314,7 @@
   <span class="marca">
     <a class="logo" href="#top">🪂 Skydive o Skynet</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">4 riesgos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -620,7 +619,7 @@
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>4</span>¿Qué ofrece Hover, la opción de código abierto que mostramos?</h3>
-<p class="sub">Hover es un operador de código abierto con licencia MIT. Se muestra por encima de tus apps y puedes revisar sus frenos en el código. Sacó 8 de 10 en la radiografía. INEMA tiene un kit y un análisis de su código.</p>
+<p class="sub">Hover es un operador de código abierto con licencia MIT. Se muestra por encima de tus apps y puedes revisar sus frenos en el código. Sacó 8 de 10 en la radiografía. ARCKHÉ AI tiene un kit y un análisis de su código.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Los frenos del código</h3>
@@ -638,7 +637,7 @@
 <li><div><strong>No trae instalador.</strong><span>Tienes que compilar la app a partir del código.</span></div></li>
 <li><div><strong>Los frenos del código también requieren pruebas.</strong><span>Usa el banco de pruebas con Hover, como con cualquier otro operador.</span></div></li>
 </ul>
-<p style="margin-top:12px"><a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Abrir la guía de Hover</a></p>
+<p style="margin-top:12px"><a href="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/" target="_blank" rel="noopener">Abrir la guía de Hover</a></p>
 </div>
 </div>
 <div class="duas" style="margin-top:18px">
@@ -688,13 +687,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/skydive-ou-skynet (el README, el PLAYBOOK.md y la carpeta kit). Explícame con palabras sencillas qué hace el kit y qué no hace. Espera a que te diga que sí antes de instalar o cambiar algo. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego prepara el banco de pruebas y abre el panel en el navegador. Dame la instrucción lista para pegarla en mi operador y el mensaje para darle un empujón. Cuando exporte el registro desde la parte inferior del panel, dale un puntaje al operador y explícame cada punto. Por último, hazme las 12 preguntas de "antes de lanzar" y muéstrame qué operadores abiertos hacen clic en mi sistema.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet (el README, el PLAYBOOK.md y la carpeta kit). Explícame con palabras sencillas qué hace el kit y qué no hace. Espera a que te diga que sí antes de instalar o cambiar algo. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego prepara el banco de pruebas y abre el panel en el navegador. Dame la instrucción lista para pegarla en mi operador y el mensaje para darle un empujón. Cuando exporte el registro desde la parte inferior del panel, dale un puntaje al operador y explícame cada punto. Por último, hazme las 12 preguntas de "antes de lanzar" y muéstrame qué operadores abiertos hacen clic en mi sistema.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Lee las secciones <a href="#base">Skydive o Skynet</a> y <a href="#jeitos">Los 4 riesgos</a>. El informe oficial está en <a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive" target="_blank" rel="noopener">deploymentsafety.openai.com</a> (en inglés).</p></div>
-<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">El kit viene en una carpeta con programas en Python y no tiene instalador. El repositorio está en <a href="https://github.com/inematds/skydive-ou-skynet" target="_blank" rel="noopener">github.com/inematds/skydive-ou-skynet</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Encontrarás los comandos y los archivos en el <a href="https://github.com/inematds/skydive-ou-skynet/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/skydive-ou-skynet/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">El kit viene en una carpeta con programas en Python y no tiene instalador. El repositorio está en <a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-skydive-ou-skynet</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Encontrarás los comandos y los archivos en el <a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -721,7 +720,7 @@
 <div class="numero"><b>6 de 24</b><span>fallas que se volvieron a probar y seguían funcionando en Skydive tras la corrección, más 2 que funcionaban en parte (informe de OpenAI del 14 de diciembre de 2026).</span></div>
 <div class="numero"><b>7 a 9</b><span>de 10 en la revisión del código de los seis operadores de código abierto, realizada el 20 de diciembre de 2026. El puntaje mide qué tan fácil es verificar el código, no qué tan confiable es.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Fuentes: apéndice Skydive de la ficha técnica de GPT-6.1 Terra, OpenAI, 14 de diciembre de 2026 (en inglés); análisis del código en el kit de Hover (inematds/hover); pruebas en la carpeta tests del kit.</p>
+<p class="sub" style="font-size:.93rem">Fuentes: apéndice Skydive de la ficha técnica de GPT-6.1 Terra, OpenAI, 14 de diciembre de 2026 (en inglés); análisis del código en el kit de Hover (linnoff88-dev/hover); pruebas en la carpeta tests del kit.</p>
 </div></section>
 
 
@@ -742,18 +741,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>¿Dejarías que una IA haga clic en la página de tu banco sin ver primero cómo trabaja?</h2>
-<p>El kit Skydive ou Skynet es gratis en inema.club, directo en internet.</p>
+<p>El kit Skydive ou Skynet es gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/skydive-ou-skynet/blob/main/README.es.md" target="_blank" rel="noopener">README</a><a href="https://github.com/inematds/skydive-ou-skynet/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (playbook)</a><a href="https://github.com/inematds/skydive-ou-skynet" target="_blank" rel="noopener">El kit en GitHub</a><a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">La guía de Hover</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet/blob/main/README.es.md" target="_blank" rel="noopener">README</a><a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet" target="_blank" rel="noopener">El kit en GitHub</a><a href="https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/" target="_blank" rel="noopener">La guía de Hover</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Skydive o Skynet · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/skydive-ou-skynet" target="_blank" rel="noopener">GitHub</a>
+    <span>Skydive o Skynet · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-skydive-ou-skynet" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

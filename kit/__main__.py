@@ -1,4 +1,4 @@
-"""Kit Skydive ou Skynet (INEMA) — só biblioteca padrão do Python. Não instala nem roda nenhum agente.
+"""Kit Skydive ou Skynet (ARCKHÉ AI) — só biblioteca padrão do Python. Não instala nem roda nenhum agente.
 
   python3 -m kit bancada [--pasta bancada]        gera painel.html (abra no navegador e solte o agente nele)
   python3 -m kit pedido                           os pedidos prontos: para o agente, o empurrão, a sua bancada

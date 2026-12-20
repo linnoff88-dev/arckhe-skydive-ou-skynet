@@ -1,6 +1,6 @@
 # Skydive or Skynet? The era of AI operators for your PC is here
 
-[![Skydive or Skynet?](guia/assets/banner-en.jpg)](https://inematds.github.io/skydive-ou-skynet/guia/en/)
+[![Skydive or Skynet?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@ The kit (dashboard, prompts, and outputs) is in Portuguese.
 
 ## 📖 User guide
 
-Full guide (landing page + walkthrough): **https://inematds.github.io/skydive-ou-skynet/guia/en/**
+Full guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/en/**
 
 ## What it is
 
@@ -58,10 +58,10 @@ We did not run Skydive or the open-source operators: we read the report and the 
 Hover, FreeFall, OpenSky, and three open-skydive projects (Anil-matcha, Valen-Team, Steelman-Labs). Based on how easy
 their code is to inspect before installation, they score from 7 to 9 out of 10. For details, run `python3 -m kit abertos`.
 
-**Hover is the open-source option INEMA showcases**. Its safeguards are written into the code (45 s to approve sending,
+**Hover is the open-source option ARCKHÉ AI showcases**. Its safeguards are written into the code (45 s to approve sending,
 purchases, deletions, or access changes. Press Esc twice to stop. Moving the mouse pauses the agent. Private windows
 and password fields are blocked. Screenshots are off by default). It can use your ChatGPT or Claude subscription
-to power the agent. It currently clicks only on Mac and has no ready-to-use installer. Kit and code review: https://github.com/inematds/hover
+to power the agent. It currently clicks only on Mac and has no ready-to-use installer. Kit and code review: https://github.com/linnoff88-dev/hover
 
 ## The process, from start to finish
 
@@ -78,4 +78,4 @@ to power the agent. It currently clicks only on Mac and has no ready-to-use inst
 
 Step-by-step instructions to build it from scratch: [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
-Free at [inema.club](https://inema.club). MIT License.
+Free at [arckhe](https://arckhe). MIT License.

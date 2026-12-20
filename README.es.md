@@ -1,6 +1,6 @@
 # ¿Skydive o Skynet? Entramos en la era de los operadores de tu PC
 
-[![¿Skydive o Skynet?](guia/assets/banner-es.jpg)](https://inematds.github.io/skydive-ou-skynet/guia/es/)
+[![¿Skydive o Skynet?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@ El kit (panel, solicitudes y resultados) está en portugués.
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://inematds.github.io/skydive-ou-skynet/guia/es/**
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/es/**
 
 ## Qué es
 
@@ -58,12 +58,12 @@ Hover, FreeFall, OpenSky y tres proyectos llamados open-skydive (Anil-matcha, Va
 La revisión del código evalúa cuánto puedes comprobar antes de instalar. Las puntuaciones van de 7 a 9 de 10.
 Consulta los detalles con `python3 -m kit abertos`.
 
-**Hover es la opción de código abierto que presenta INEMA**. Los controles están escritos en el código (45 s para
+**Hover es la opción de código abierto que presenta ARCKHÉ AI**. Los controles están escritos en el código (45 s para
 aprobar un envío, una compra, un borrado o un cambio de acceso. Presionar Esc dos veces detiene al agente.
 Mover el mouse lo pone en pausa. Las ventanas de incógnito y los campos de contraseña están bloqueados.
 Las capturas de pantalla vienen desactivadas de forma predeterminada). Puedes usar tu suscripción a ChatGPT
 o Claude para alimentar al agente. Por ahora, solo hace clic en Mac y aún no tiene instalador. Kit y análisis
-del código: https://github.com/inematds/hover
+del código: https://github.com/linnoff88-dev/hover
 
 ## El proceso, de principio a fin
 
@@ -80,4 +80,4 @@ del código: https://github.com/inematds/hover
 
 Paso a paso para construirlo desde cero: [PLAYBOOK.md](PLAYBOOK.md) (en portugués).
 
-Gratis en [inema.club](https://inema.club). Licencia MIT.
+Gratis en [arckhe](https://arckhe). Licencia MIT.

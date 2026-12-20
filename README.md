@@ -1,12 +1,12 @@
 # Skydive ou Skynet? Entramos na era dos operadores do seu PC
 
-[![Skydive ou Skynet?](guia/assets/banner.jpg)](https://inematds.github.io/skydive-ou-skynet/guia/)
+[![Skydive ou Skynet?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/skydive-ou-skynet/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-skydive-ou-skynet/guia/**
 
 ## O que é
 
@@ -56,10 +56,10 @@ Não testamos o Skydive nem os operadores abertos: lemos o relatório e o códig
 Hover, FreeFall, OpenSky e três open-skydive (Anil-matcha, Valen-Team, Steelman-Labs). O raio-x do código
 (dá para conferir antes de instalar?) vai de 7 a 9 de 10. Detalhe: `python3 -m kit abertos`.
 
-**O Hover é a opção aberta que o INEMA mostra**: os freios estão escritos no código (45 s para aprovar envio,
+**O Hover é a opção aberta que o ARCKHÉ AI mostra**: os freios estão escritos no código (45 s para aprovar envio,
 compra, apagar ou mudar acesso; Esc duas vezes para; mexer o mouse pausa; janela anônima e campo de senha
 bloqueados; print da tela desligado no padrão) e o cérebro pode ser a sua assinatura do ChatGPT ou do Claude.
-Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do código: https://github.com/inematds/hover
+Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do código: https://github.com/linnoff88-dev/hover
 
 ## O processo, do início ao fim
 
@@ -76,4 +76,4 @@ Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do c�
 
 Passo a passo para construir do zero: [PLAYBOOK.md](PLAYBOOK.md).
 
-Grátis no [inema.club](https://inema.club). Licença MIT.
+Grátis no [arckhe](https://arckhe). Licença MIT.
